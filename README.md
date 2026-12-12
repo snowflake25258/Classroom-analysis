@@ -102,7 +102,7 @@ Key documents:
 
 ## Third-party / privacy
 
-The original teacher-provided Flask/visual project, model weights, course media, and student data are **not** part of this repository. Sample data is anonymized/aggregated. API keys must be supplied via `.env`; no real keys are committed.
+The original provided Flask/visual project, model weights, course media, and student data are **not** part of this repository. Sample data is anonymized/aggregated. API keys must be supplied via `.env`; no real keys are committed.
 
 ## License
 
