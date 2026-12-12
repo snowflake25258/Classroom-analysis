@@ -1,0 +1,98 @@
+{
+  "discourse_form": {
+    "summary": "本班课堂对话整体呈现知识理解主导、表达交流略优的特点，知识理解占比76.8%，接近优质指标，实践应用8.5%高于优质标准，说明学生具备一定知识复现与应用意识。但结构失衡明显：观察记忆达28.0%，远高于优质2%，而概括理解、说明论证分别低于优质指标，反映对话多停留于表层识记，深度理解与论证不足；创造迁移仅1.2%，发现创新为0，综合问题解决缺失，显示高阶思维培养薄弱。建议压缩机械问答，围绕核心概念设计概括、比较与说明论证任务；增加真实情境中的简单及综合问题解决，引导学生经历猜想、验证、反思与迁移；同时关注情感表达与创造性展示，提升有效分类率，推动课堂对话由知识接受向思维建构转变。",
+    "total": 119,
+    "valid": 82,
+    "model": "qwen3.8-flash",
+    "classifications": [
+      {
+        "primary_category_name": "知识理解",
+        "ratio": 76.8,
+        "Quality_lessons": 76,
+        "secondary_classifications": [
+          {
+            "secondary_category_name": "观察记忆",
+            "ratio": 28.0,
+            "Quality_lessons": 2
+          },
+          {
+            "secondary_category_name": "概括理解",
+            "ratio": 14.6,
+            "Quality_lessons": 20
+          },
+          {
+            "secondary_category_name": "说明论证",
+            "ratio": 34.1,
+            "Quality_lessons": 54
+          }
+        ]
+      },
+      {
+        "primary_category_name": "表达交流",
+        "ratio": 13.4,
+        "Quality_lessons": 12,
+        "secondary_classifications": [
+          {
+            "secondary_category_name": "经历经验",
+            "ratio": 6.1,
+            "Quality_lessons": 4
+          },
+          {
+            "secondary_category_name": "主观看法",
+            "ratio": 6.1,
+            "Quality_lessons": 4
+          },
+          {
+            "secondary_category_name": "情感态度",
+            "ratio": 1.2,
+            "Quality_lessons": 4
+          }
+        ]
+      },
+      {
+        "primary_category_name": "实践应用",
+        "ratio": 8.5,
+        "Quality_lessons": 0,
+        "secondary_classifications": [
+          {
+            "secondary_category_name": "分析计算",
+            "ratio": 2.4,
+            "Quality_lessons": 0
+          },
+          {
+            "secondary_category_name": "推测解释",
+            "ratio": 6.1,
+            "Quality_lessons": 0
+          },
+          {
+            "secondary_category_name": "简单问题解决",
+            "ratio": 0.0,
+            "Quality_lessons": 0
+          }
+        ]
+      },
+      {
+        "primary_category_name": "创造迁移",
+        "ratio": 1.2,
+        "Quality_lessons": 12,
+        "secondary_classifications": [
+          {
+            "secondary_category_name": "综合问题解决",
+            "ratio": 0.0,
+            "Quality_lessons": 0
+          },
+          {
+            "secondary_category_name": "猜想探究",
+            "ratio": 1.2,
+            "Quality_lessons": 0
+          },
+          {
+            "secondary_category_name": "发现创新",
+            "ratio": 0.0,
+            "Quality_lessons": 12
+          }
+        ]
+      }
+    ]
+  }
+}
